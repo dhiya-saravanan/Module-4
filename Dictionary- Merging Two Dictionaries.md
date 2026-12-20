@@ -23,5 +23,7 @@ print(dict3)
 
 ## Output
 <img width="603" height="82" alt="image" src="https://github.com/user-attachments/assets/b76bc1d1-d549-43f6-9c01-e2d4d7c58d48" />
+
+
 ## Result
 The program has been verified
